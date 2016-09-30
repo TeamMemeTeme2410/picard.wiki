@@ -5,14 +5,19 @@ Python 2.7.12
 sudo apt-get remove python
 
 sudo apt-get install build-essential checkinstall
+
 sudo apt-get install libreadline-gplv2-dev libncursesw5-dev libssl-dev libsqlite3-dev tk-dev libgdbm-dev libc6-dev libbz2-dev
 
 cd /usr/src
+
 sudo wget https://www.python.org/ftp/python/2.7.12/Python-2.7.12.tgz
+
 sudo tar xzf Python-2.7.12.tgz
 
 cd Python-2.7.12
+
 sudo ./configure
+
 sudo make altinstall
 
 sudo apt-get install python-pip
@@ -26,6 +31,7 @@ sudo apt-get install python-qt4
 sudo apt-get install python-libdiscid
 
 sudo pip install mutagen
+
 sudo pip install discid
 
 Git
@@ -42,6 +48,7 @@ git pull
 Picard
 
 python setup.py build_ext -i
+
 python setup.py build_locales -i
 
 Running Picard
@@ -51,6 +58,7 @@ python tagger.py
 Sending Changes
 
 git commit -am "Message Description"
+
 git push origin edit-readme
 
 // cli will ask for your git username and password
