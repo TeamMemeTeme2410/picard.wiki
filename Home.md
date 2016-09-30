@@ -16,9 +16,13 @@ sudo ./configure
 sudo make altinstall
 
 sudo apt-get install python-pip
+
 sudo apt-get install python-dev
+
 sudo apt-get install python-setuptools
+
 sudo apt-get install python-qt4
+
 sudo apt-get install python-libdiscid
 
 sudo pip install mutagen
